@@ -73,10 +73,10 @@ Cada uno tiene su `CLAUDE.md`: **leerlo antes de decir qué le falta a una app**
 |---|---|---|
 | `ZeroGallery` | Gallery | Fotos y vídeo; desde la 0.5 los manda a la tele (DLNA y Google Cast, tecla `V`) |
 | `CardputerZero-Music` | Music | Fork de la app oficial (rama `carpetas` de `baltamir1978/Music`): carpetas y mandar a la tele; comparte el código de DLNA/Cast con ZeroGallery |
-| `ZeroPower` | Power | Ahorro de batería y ajustes de energía (en la tienda) |
+| `ZeroPower` | Power | Ahorro de batería y ajustes de energía (en la tienda): perfiles enchufado/batería, Deep sleep, Danger Zone (undervolt/overclock); lo que Bruno tiene puesto, en la memoria `cpzero-estado-aparato` |
 | `ZeroRemote` | — | La pantalla remota de arriba (`Tools/instalar.sh` la instala en cpzero) |
 | `ZeroTVBGone` ☁ | TV-B-Gone | Apagar teles por infrarrojos |
-| `ZeroGPS` ☁ | — | GPS con los mapas del IGN (Cap LoRa-1262); **desinstalada** del aparato el 24-nov-2026, con sus mapas (sigue en la tienda) |
+| `ZeroGPS` | — | GPS con los mapas del IGN (Cap LoRa-1262), en español e inglés desde la 0.6.0; **desinstalada** del aparato el 24-nov-2026, con sus mapas (sigue en la tienda). Vuelve a estar en `~/Proyectos` desde el 9-dic-2026 |
 | `ZeroRF-NFC` ☁ | — | Sub-GHz y NFC (Cap CC1101+NFC); **desinstalada** el 24-nov-2026 |
 | `CPZero` | — | La configuración de esta sesión (este CLAUDE.md y su servicio); se instala desde el portátil |
 
