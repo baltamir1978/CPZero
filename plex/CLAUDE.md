@@ -21,9 +21,12 @@ Montada el 22-nov-2026 desde el portátil. Responder siempre en español.
   «File sharing»; también se cambian en `~/.config/zeroremote/remote.conf` (`screen=`,
   `files=`). Servicio: `systemctl status zeroremote`. Para ver la pantalla desde aquí sin
   navegador: `ssh cpzero 'head -c 108800 /dev/fb0'` da una imagen RGB565 de 320×170.
-- **El lanzador se cae con 20 apps** (launcher#268): había 15 el 22-nov-2026 (se quitaron
-  FactoryTest, GPS de origen, IR Chat, Keyboard Guide y SubG Chat, y se ocultó la calculadora) y el
-  24-nov-2026 se desinstalaron IGN GPS y RF / NFC. Contar antes de instalar otra.
+- **No hay límite de 20 apps** (launcher#268, cerrado el 25-nov-2026): el lanzador se cae si un
+  icono es un **PNG de 16 bits por canal** (desborda el búfer de LodePNG; que fueran 20 era
+  casualidad). Arreglado en el PR #280, que aún no está en la 0.6.111 instalada el 9-dic-2026:
+  hasta que llegue, los iconos de las apps, siempre PNG de 8 bits (`file icono.png`). El
+  22-nov-2026 se quitaron FactoryTest, GPS de origen, IR Chat, Keyboard Guide y SubG Chat (y se
+  ocultó la calculadora), y el 24-nov-2026 IGN GPS y RF / NFC: el 9-dic-2026 hay 14 apps.
 - **Ver la pantalla como imagen**: `ssh cpzero 'head -c 108800 /dev/fb0' > fb.raw` y
   `ffmpeg -f rawvideo -pixel_format rgb565le -video_size 320x170 -i fb.raw -frames:v 1 fb.png`
   (negro = pantalla dormida). Las letras salen más altas en el aparato que en el simulador:
